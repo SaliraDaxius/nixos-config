@@ -24,6 +24,8 @@
         ./modules/plover.nix
         ./modules/nvim.nix
 	./modules/niri.nix
+        ./modules/home-manager.nix
+	inputs.home-manager.nixosModules.home-manager
       ];
     }; 
 

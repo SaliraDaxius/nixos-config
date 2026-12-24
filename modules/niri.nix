@@ -1,7 +1,6 @@
 { pkgs, ... }: {
   environment.systemPackages = with pkgs; [
     mako # notification daemon
-    waybar # taskbar
     polkit # for authentication/security
     swaybg # wallpaper
     rofi # launcher
@@ -15,5 +14,22 @@
   services.displayManager.sddm = {
     enable = true;
     wayland.enable = true;
+  };
+
+  home-manager.users.salira = {
+    xdg.configFile = {
+      "niri/config.kdl".source = ../assets/configs/niri.kdl;
+
+      # Waybar styling from
+      # https://gist.github.com/nalakawula/c888bf832277d008cee11cacbe92d0db
+      "waybar/config.jsonc".source = ../assets/configs/waybar.jsonc;
+      "waybar/style.css".source = ../assets/configs/waybar.css;
+    };
+
+    programs = {
+      waybar = {
+        enable = true;
+      };
+    };
   };
 } 

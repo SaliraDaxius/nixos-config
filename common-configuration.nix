@@ -37,8 +37,19 @@
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
 
+  # Setup fonts
+  fonts = {
+    enableDefaultPackages = true;
+    packages = with pkgs; [
+      monocraft
+    ];
 
-  
+    fontconfig.defaultFonts = {
+      serif = [ "Monocraft" ];
+      sansSerif = [ "Monocraft" ];
+      monospace = [ "Monocraft" ];
+    };
+  };
 
   # Configure keymap in X11
   services.xserver.xkb.layout = "us";
@@ -85,6 +96,7 @@
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     wget
     github-cli
+    wl-clipboard
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

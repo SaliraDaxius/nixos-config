@@ -631,7 +631,7 @@ binds {
     Mod+Shift+P { power-off-monitors; }
 
     // Launcher
-    Mod+Space { spawn-sh "tofi-drun --prompt-text \">\" --config \"/etc/nixos/assets/tofi.conf\" --font \"/etc/nixos/assets/FanwoodText-Regular.ttf\" | bash"; }
+    Mod+Space { spawn-sh "tofi-drun --prompt-text \">\" --config \"/etc/nixos/assets/tofi.conf\" --font \"/etc/nixos/assets/Monocraft.ttf\" | bash"; }
 
     Mod+B { spawn "firefox"; }
 }
