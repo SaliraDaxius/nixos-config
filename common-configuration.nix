@@ -14,7 +14,7 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  networking.hostName = "theseus"; # Define your hostname.
+  # networking.hostName = "theseus"; # Define your hostname.
 
   # Configure network connections interactively with nmcli or nmtui.
   networking.networkmanager.enable = true;
@@ -102,15 +102,15 @@
     # openssh.enable = true;
 
     # gimme desktop
-    xserver.enable = true;
-    desktopManager.plasma6.enable = true;
-    displayManager = {
-      sddm = {
-        enable = true;
-        autoNumlock = true;
-        wayland.enable = true;
-      };
-    };
+    # xserver.enable = true;
+    # desktopManager.plasma6.enable = true;
+    # displayManager = {
+    #   sddm = {
+    #     enable = true;
+    #     autoNumlock = true;
+    #     wayland.enable = true;
+    #   };
+    # };
   };
 
   # Open ports in the firewall.

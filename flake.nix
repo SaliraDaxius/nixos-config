@@ -3,6 +3,12 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+    home-manager = {
+      url = "github:nix-community/home-manager/release-26.05";
+
+      # Keep home-manager's nixpkgs aligned with ours so it doesn't duplicate everything
+      inputs.nixpkgs.follows = "nixpkgs"; 
+    };
     plover-flake.url = "github:openstenoproject/plover-flake";
   };
 
@@ -14,6 +20,7 @@
       modules = [ 
         ./common-configuration.nix
 	./hosts/theseus/hardware-configuration.nix
+	./hosts/theseus/configuration.nix
         ./modules/plover.nix
         ./modules/nvim.nix
 	./modules/niri.nix
@@ -26,9 +33,12 @@
       modules = [
         ./common-configuration.nix
 	./hosts/hazel/hardware-configuration.nix
+	./hosts/hazel/configuration.nix
 	./modules/plover.nix
 	./modules/nvim.nix
 	./modules/niri.nix
+	./modules/home-manager.nix
+	inputs.home-manager.nixosModules.home-manager
       ];
     };
     
