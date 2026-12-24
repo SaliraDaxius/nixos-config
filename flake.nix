@@ -21,6 +21,7 @@
         ./common-configuration.nix
 	./hosts/theseus/hardware-configuration.nix
 	./hosts/theseus/configuration.nix
+	./hosts/theseus/sunshine.nix
         ./modules/plover.nix
         ./modules/nvim.nix
 	./modules/niri.nix
