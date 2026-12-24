@@ -26,6 +26,7 @@
 	./modules/niri.nix
         ./modules/home-manager.nix
 	inputs.home-manager.nixosModules.home-manager
+	./modules/gaming.nix
       ];
     }; 
 
@@ -41,6 +42,7 @@
 	./modules/niri.nix
 	./modules/home-manager.nix
 	inputs.home-manager.nixosModules.home-manager
+	./modules/gaming.nix
       ];
     };
     

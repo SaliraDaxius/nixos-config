@@ -35,7 +35,7 @@
   # };
 
   # Enable the X11 windowing system.
-  # services.xserver.enable = true;
+  services.xserver.enable = true;
 
   # Setup fonts
   fonts = {
@@ -97,6 +97,7 @@
     wget
     github-cli
     wl-clipboard
+    xwayland-satellite
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

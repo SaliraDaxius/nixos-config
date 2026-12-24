@@ -2,6 +2,7 @@
   environment.systemPackages = with pkgs; [
     mako # notification daemon
     polkit # for authentication/security
+    waybar
     swaybg # wallpaper
     rofi # launcher
     tofi # the one you can make pretty
@@ -24,12 +25,6 @@
       # https://gist.github.com/nalakawula/c888bf832277d008cee11cacbe92d0db
       "waybar/config.jsonc".source = ../assets/configs/waybar.jsonc;
       "waybar/style.css".source = ../assets/configs/waybar.css;
-    };
-
-    programs = {
-      waybar = {
-        enable = true;
-      };
     };
   };
 } 
