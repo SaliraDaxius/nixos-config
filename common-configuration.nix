@@ -99,6 +99,7 @@
     wl-clipboard
     xwayland-satellite
     pciutils
+    btop-cuda
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

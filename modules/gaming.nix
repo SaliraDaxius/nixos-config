@@ -1,12 +1,14 @@
-{ nixpkgs, ... }: {
+{ pkgs, ... }: {
   nixpkgs.config.allowUnfreePackages = [
     "steam"
     "steam-unwrapped"
   ];
 
-  programs = {
-    steam = {
-      enable = true;
-    };
+  programs.steam = {
+    enable = true;
+    remotePlay.openFirewall = true;
+    extraCompatPackages = [ pkgs.proton-ge-bin ];
   };
+
+  programs.gamemode.enable = true;
 }

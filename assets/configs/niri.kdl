@@ -106,6 +106,12 @@ input {
     position x=1280 y=0
 }
 
+output "DP-5" {
+    mode "2560x1440@143.912"
+    scale 1
+    transform "normal"
+}
+
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://niri-wm.github.io/niri/Configuration:-Layout
