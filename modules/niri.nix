@@ -1,12 +1,19 @@
 { pkgs, ... }: {
   environment.systemPackages = with pkgs; [
     mako # notification daemon
-    polkit # for authentication/security
+    # polkit # for authentication/security
     waybar
     swaybg # wallpaper
     rofi # launcher
     tofi # the one you can make pretty
+    fuzzel
+    swaylock
+    swayidle
   ];
+
+  security.polkit.enable = true;
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.swaylock = {};
 
   # gimme desktop
   programs.niri.enable = true;
@@ -14,7 +21,7 @@
   # Login manager
   services.displayManager.sddm = {
     enable = true;
-    wayland.enable = true;
+    wayland.enable = false;
   };
 
   home-manager.users.salira = {
