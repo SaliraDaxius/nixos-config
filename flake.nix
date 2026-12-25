@@ -38,6 +38,7 @@
         ./common-configuration.nix
 	./hosts/hazel/hardware-configuration.nix
 	./hosts/hazel/configuration.nix
+	./hosts/hazel/moonlight.nix
 	./modules/plover.nix
 	./modules/nvim.nix
 	./modules/niri.nix
