@@ -1,4 +1,4 @@
-{ ... }: {
+{ pkgs, ... }: {
   networking.hostName = "hazel"; # Define your hostname.
 
   nixpkgs.config.allowUnfreePackages = [
@@ -9,4 +9,8 @@
   hardware.graphics.enable32Bit = true;
   services.xserver.videoDrivers = [ "nvidia" "modesetting" "fbdev" ];
   hardware.nvidia.open = true;
+
+  environment.systemPackages = with pkgs; [
+    brightnessctl
+  ];
 }
