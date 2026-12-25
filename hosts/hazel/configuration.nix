@@ -1,3 +1,12 @@
 { ... }: {
   networking.hostName = "hazel"; # Define your hostname.
+
+  nixpkgs.config.allowUnfreePackages = [
+    "nvidia-x11"
+    "nvidia-settings"
+  ];
+  hardware.graphics.enable = true;
+  hardware.graphics.enable32Bit = true;
+  services.xserver.videoDrivers = [ "nvidia" "modesetting" "fbdev" ];
+  hardware.nvidia.open = true;
 }
