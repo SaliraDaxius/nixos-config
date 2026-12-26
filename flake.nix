@@ -28,6 +28,7 @@
         ./modules/home-manager.nix
 	inputs.home-manager.nixosModules.home-manager
 	./modules/gaming.nix
+	./modules/bluetooth.nix
       ];
     }; 
 
@@ -45,6 +46,7 @@
 	./modules/home-manager.nix
 	inputs.home-manager.nixosModules.home-manager
 	./modules/gaming.nix
+	./modules/bluetooth.nix
       ];
     };
     
