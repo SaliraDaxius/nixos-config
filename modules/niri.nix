@@ -21,7 +21,7 @@
   # Login manager
   services.displayManager.sddm = {
     enable = true;
-    wayland.enable = false;
+    wayland.enable = true;
   };
 
   home-manager.users.salira = {
