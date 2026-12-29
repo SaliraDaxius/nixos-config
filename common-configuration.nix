@@ -102,6 +102,8 @@
     btop-cuda
     pciutils
     btop-cuda
+    pavucontrol
+    easyeffects
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
