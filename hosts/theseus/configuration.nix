@@ -21,4 +21,6 @@
     #jack.enable = true;
   };
 
+  # For some reason this needs to be disabled on my desktop specifically
+  services.displayManager.sddm.wayland.enable = false;
 }

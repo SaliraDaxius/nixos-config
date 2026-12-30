@@ -14,4 +14,5 @@
   services.xserver.videoDrivers = [ "nvidia" "modesetting" "fbdev" ];
   hardware.nvidia.open = true;
 
+  services.displayManager.sddm.wayland.enable = true;
 }
