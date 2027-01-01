@@ -274,7 +274,7 @@ layout {
 // See the binds section below for more spawn examples.
 
 // This line starts waybar, a commonly used bar for Wayland compositors.
-spawn-at-startup "waybar"
+// spawn-at-startup "waybar"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
@@ -640,4 +640,8 @@ binds {
     Mod+Space { spawn-sh "tofi-drun --prompt-text \">\" --config \"/etc/nixos/assets/tofi.conf\" --font \"/etc/nixos/assets/Monocraft.ttf\" | bash"; }
 
     Mod+B { spawn "firefox"; }
+
 }
+
+// Noctalia
+spawn-at-startup "noctalia"

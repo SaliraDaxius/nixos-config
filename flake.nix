@@ -29,6 +29,7 @@
 	inputs.home-manager.nixosModules.home-manager
 	./modules/gaming.nix
 	./modules/bluetooth.nix
+	./modules/noctalia.nix
       ];
     }; 
 
@@ -47,6 +48,7 @@
 	inputs.home-manager.nixosModules.home-manager
 	./modules/gaming.nix
 	./modules/bluetooth.nix
+	./modules/noctalia.nix
       ];
     };
     
