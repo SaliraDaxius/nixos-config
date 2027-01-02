@@ -1,0 +1,5 @@
+{ ... }: {
+  services.slskd = {
+    enable = true;
+  };
+}

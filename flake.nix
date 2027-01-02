@@ -49,6 +49,7 @@
 	./modules/gaming.nix
 	./modules/bluetooth.nix
 	./modules/noctalia.nix
+	./modules/slskd.nix
       ];
     };
     
