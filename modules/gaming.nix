@@ -11,4 +11,5 @@
   };
 
   programs.gamemode.enable = true;
+  users.users.salira.extraGroups = [ "gamemode" ];
 }
